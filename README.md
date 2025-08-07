@@ -25,11 +25,8 @@ A visually interactive and insightful Power BI Dashboard designed to analyze and
 - Power BI Desktop
 - DAX (Data Analysis Expressions)
 - Power Query (M Language)
-- [Data Source: Superstore / Custom Excel / SQL / etc.]
 
-## 📷 Dashboard Preview
 
-![Dashboard Preview](images/dashboard_preview.png)
 
 ## 📊 KPIs & Insights
 
@@ -53,13 +50,5 @@ A visually interactive and insightful Power BI Dashboard designed to analyze and
 - Adding predictive analytics using Python/R scripts
 - Embedding the dashboard in a web portal using Power BI Service
 
-## 🧑‍💻 Author
 
-**[Your Name]**  
-📧 [your.email@example.com]  
-🔗 [LinkedIn/GitHub/Portfolio Link]
-
----
-
-Feel free to ⭐ the repo if you found it useful!
 
